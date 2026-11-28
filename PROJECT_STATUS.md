@@ -50,7 +50,7 @@
 
 ### Validação
 
-- Validado em **Linux** com Node 22. Windows e macOS **não foram testados** (o código evita APIs específicas de plataforma e documenta as diferenças conhecidas, como sinais no Windows).
+- Validado automaticamente pela CI (GitHub Actions, `.github/workflows/ci.yml`) em **Linux e Windows**, com **Node 22 e 24**, sem acesso à rede: links externos e o exemplo que usa HTTPS real são verificados só localmente (`npm run report -- --network`). **macOS não é testado.** No Windows, o teste de falha de gravação do projeto 04 é ignorado, porque depende de permissões POSIX.
 - Alguns exemplos imprimem medições de tempo/memória que variam entre execuções e máquinas; nenhuma verificação automática depende desses valores, exceto limites folgados em exercícios.
 - O conteúdo foi revisado tecnicamente durante a construção, mas ainda **não passou por revisão humana independente**.
 
@@ -73,5 +73,4 @@
 1. Estudar os módulos na ordem e atualizar a tabela de progresso do README.
 2. Preencher os `notes.md` de cada aula com observações pessoais.
 3. Resolver os desafios de nível 4 e registrar as soluções em um branch próprio.
-4. Adicionar CI (GitHub Actions) rodando `npm run validate` e `npm test` em Node 22 e 24, em Linux e Windows.
-5. Criar as aulas de expansão listadas acima, começando por testes e depuração.
+4. Criar as aulas de expansão listadas acima, começando por testes e depuração.

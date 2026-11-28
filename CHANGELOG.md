@@ -6,6 +6,15 @@ O formato segue [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) e o pro
 
 ## [Não lançado]
 
+### Adicionado
+
+- CI no GitHub Actions: `npm run validate` em Node 22 e 24, Linux e Windows.
+
+### Corrigido
+
+- Exemplo de desligamento gracioso (`os-e-process/03`): no Windows, `process.kill(pid, 'SIGTERM')` encerra o processo sem executar handlers; o exemplo agora usa `process.emit()` nessa plataforma.
+- Exercício e solução 02 do módulo HTTP: o teste dependia de um atraso fixo de 20ms e falhava em máquinas lentas; agora espera a condição.
+
 ## [0.1.0] - 2026-11-28
 
 ### Adicionado

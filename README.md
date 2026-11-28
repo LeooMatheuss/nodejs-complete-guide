@@ -1,5 +1,6 @@
 # Node.js Complete Guide
 
+[![CI](https://github.com/LeooMatheuss/nodejs-complete-guide/actions/workflows/ci.yml/badge.svg)](https://github.com/LeooMatheuss/nodejs-complete-guide/actions/workflows/ci.yml)
 ![Node.js](https://img.shields.io/badge/node-%3E%3D22-339933?logo=node.js&logoColor=white)
 ![Express](https://img.shields.io/badge/express-5.x-000000?logo=express&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES2024-F7DF1E?logo=javascript&logoColor=black)
