@@ -45,7 +45,8 @@ await new Promise((r) => server.listen(0, r));
 const url = `http://localhost:${server.address().port}`;
 
 const pending = [fetch(url).then((r) => r.text()), fetch(url).then((r) => r.text())];
-await delay(20);
+// Espera as duas requisições chegarem ao servidor (sem depender de um atraso fixo).
+for (const start = Date.now(); inFlight() < 2 && Date.now() - start < 2_000; ) await delay(5);
 assert.equal(inFlight(), 2);
 const closing = shutdown();
 assert.deepEqual(await Promise.all(pending), ['feito', 'feito']);
