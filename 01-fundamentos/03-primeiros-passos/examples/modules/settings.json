@@ -1,0 +1,4 @@
+{
+  "appName": "Guia Node.js",
+  "features": ["cli", "env", "modules"]
+}
