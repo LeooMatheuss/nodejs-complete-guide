@@ -1,0 +1,18 @@
+{
+  "name": "projeto-04-api-com-persistencia",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API REST de tarefas com Express 5 e persistência em arquivo JSON (escrita atômica, fila de gravação, versão de esquema), com repositório substituível.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.9"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "dev": "node --watch --env-file-if-exists=.env src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

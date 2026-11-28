@@ -1,0 +1,13 @@
+{
+  "name": "projeto-02-api-rest",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API REST de tarefas sem framework: roteador próprio, validação, erros padronizados e paginação.",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  }
+}
