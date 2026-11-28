@@ -8,7 +8,10 @@
  *   4. O servidor para de aceitar novas conexões, conclui a requisição e sai com 0.
  *
  * Em produção, quem envia o SIGTERM é o Docker/Kubernetes/systemd (ou Ctrl+C → SIGINT).
- * Observação: no Windows, SIGTERM não é suportado da mesma forma; SIGINT funciona.
+ * Observação: no Windows não existem sinais POSIX. process.kill(pid, 'SIGTERM')
+ * encerra o processo imediatamente, sem executar handlers. Por isso, nessa
+ * plataforma a demonstração dispara o evento com process.emit() — o mesmo
+ * handler roda, mas nenhum sinal real é enviado. Ctrl+C (SIGINT) funciona.
  */
 import http from 'node:http';
 import { setTimeout as delay } from 'node:timers/promises';
@@ -45,7 +48,8 @@ server.listen(0, async () => {
 
   const pending = fetch(url, { headers: { connection: 'close' } }).then((r) => r.text());
   await delay(50);
-  process.kill(process.pid, 'SIGTERM'); // simula o orquestrador
+  if (process.platform === 'win32') process.emit('SIGTERM', 'SIGTERM'); // ver observação no topo
+  else process.kill(process.pid, 'SIGTERM'); // simula o orquestrador
 
   console.log('[cliente ] resposta durante o desligamento:', await pending);
   await fetch(url).catch((e) => console.log('[cliente ] nova requisição recusada:', e.cause?.code ?? e.message));
