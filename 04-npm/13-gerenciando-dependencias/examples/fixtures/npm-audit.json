@@ -1,0 +1,39 @@
+{
+  "auditReportVersion": 2,
+  "vulnerabilities": {
+    "cookie": {
+      "name": "cookie",
+      "severity": "low",
+      "isDirect": false,
+      "via": [{ "source": 1000001, "name": "cookie", "title": "Exemplo fictício: validação insuficiente de nome de cookie", "severity": "low", "range": "<0.7.0" }],
+      "effects": ["express"],
+      "range": "<0.7.0",
+      "nodes": ["node_modules/cookie"],
+      "fixAvailable": true
+    },
+    "path-to-regexp": {
+      "name": "path-to-regexp",
+      "severity": "high",
+      "isDirect": false,
+      "via": [{ "source": 1000002, "name": "path-to-regexp", "title": "Exemplo fictício: backtracking excessivo (ReDoS)", "severity": "high", "range": "<0.1.12" }],
+      "effects": ["express"],
+      "range": "<0.1.12",
+      "nodes": ["node_modules/path-to-regexp"],
+      "fixAvailable": true
+    },
+    "legacy-markdown": {
+      "name": "legacy-markdown",
+      "severity": "critical",
+      "isDirect": true,
+      "via": [{ "source": 1000003, "name": "legacy-markdown", "title": "Exemplo fictício: XSS em links renderizados", "severity": "critical", "range": "*" }],
+      "effects": [],
+      "range": "*",
+      "nodes": ["node_modules/legacy-markdown"],
+      "fixAvailable": false
+    }
+  },
+  "metadata": {
+    "vulnerabilities": { "info": 0, "low": 1, "moderate": 0, "high": 1, "critical": 1, "total": 3 },
+    "dependencies": { "prod": 70, "dev": 210, "optional": 2, "peer": 0, "total": 282 }
+  }
+}

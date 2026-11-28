@@ -1,0 +1,16 @@
+{
+  "name": "demo-scripts",
+  "version": "2.4.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prebuild": "node scripts/task.js limpar 30",
+    "build": "node scripts/task.js compilar 60",
+    "postbuild": "node scripts/task.js verificar 20",
+    "info": "node ../01-exemplo-basico.js",
+    "lint": "node scripts/task.js lint 80",
+    "typecheck": "node scripts/task.js tipos 50",
+    "test": "node scripts/task.js testes 40",
+    "broken": "node scripts/task.js quebrado 10 --fail"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "@guia-nodejs/money-format",
+  "version": "1.0.0",
+  "description": "Formata valores monetários em reais (biblioteca didática — não publicada).",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": ["src"],
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "keywords": ["moeda", "brl", "formatacao"],
+  "scripts": {
+    "test": "node --test",
+    "prepublishOnly": "npm test"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

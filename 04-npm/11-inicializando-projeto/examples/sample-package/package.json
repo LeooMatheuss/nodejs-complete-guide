@@ -1,0 +1,22 @@
+{
+  "name": "@guia/slugify-pt",
+  "version": "1.2.0",
+  "description": "Gera slugs a partir de textos em português (pacote didático, não publicado).",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": {
+      "import": "./src/index.js",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "slugify-pt": "./bin/cli.js"
+  },
+  "files": ["src", "bin"],
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": ["slug", "url", "pt-br"]
+}
