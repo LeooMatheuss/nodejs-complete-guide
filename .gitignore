@@ -1,0 +1,34 @@
+# Dependências
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Ambiente e segredos — nunca versionar
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Dados gerados pelos projetos práticos em tempo de execução
+06-projetos-praticos/**/data/*.json
+!06-projetos-praticos/**/data/.gitkeep
+
+# Saídas de testes e cobertura
+coverage/
+.nyc_output/
+*.tgz
+
+# Sistema operacional / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Temporários
+tmp/
+.tmp/

@@ -1,0 +1,34 @@
+{
+  "name": "nodejs-complete-guide",
+  "version": "0.1.0",
+  "description": "Repositório educacional de estudos e referência técnica sobre Node.js — dos fundamentos ao Express, com exemplos executáveis, exercícios e projetos práticos.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Léo Matheus",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "validate": "node scripts/validate-all.js",
+    "validate:structure": "node scripts/validate-structure.js",
+    "validate:links": "node scripts/check-links.js",
+    "validate:exercises": "node scripts/validate-exercises.js",
+    "validate:syntax": "node scripts/check-syntax.js",
+    "validate:external-links": "node scripts/check-external-links.js",
+    "examples": "node scripts/run-examples.js",
+    "test": "node --test \"06-projetos-praticos/**/test/*.test.js\" \"04-npm/15-publicando-pacotes/examples/my-lib/test/*.test.js\" \"scripts/**/*.test.js\"",
+    "report": "node scripts/validate-all.js --report"
+  },
+  "keywords": [
+    "nodejs",
+    "javascript",
+    "express",
+    "npm",
+    "estudos",
+    "guia"
+  ],
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
