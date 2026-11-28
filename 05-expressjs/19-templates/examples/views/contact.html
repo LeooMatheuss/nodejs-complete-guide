@@ -1,0 +1,14 @@
+<h1>Contato</h1>
+{{#if flash}}<p class="flash">{{ flash }}</p>{{/if}}
+{{#if errors}}
+<ul class="errors">
+  {{#each errors}}<li>{{ this }}</li>
+  {{/each}}
+</ul>
+{{/if}}
+<form method="post" action="/contact">
+  <input name="name" value="{{ values.name }}">
+  <input name="email" value="{{ values.email }}">
+  <textarea name="message">{{ values.message }}</textarea>
+  <button>Enviar</button>
+</form>

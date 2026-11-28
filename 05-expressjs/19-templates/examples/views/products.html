@@ -1,0 +1,9 @@
+<h1>{{ title }}</h1>
+{{#if products}}
+<ul>
+  {{#each products}}<li>#{{ @index }} — {{ this.name }}: R$ {{ this.price }}</li>
+  {{/each}}
+</ul>
+{{else}}
+<p>Nenhum produto cadastrado.</p>
+{{/if}}
